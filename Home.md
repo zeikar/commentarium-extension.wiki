@@ -11,7 +11,7 @@ With Commentarium, users can seamlessly integrate a commenting system into their
 - **Vote on Comments**: Upvote and downvote system for ranking comments
 
 ## 📬 Support & Contact
-- Report Issues: [GitHub Issues](https://github.com/your-repo/commentarium/issues)
-- Discussions: [GitHub Discussions](https://github.com/your-repo/commentarium/discussions)
+- Report Issues: [GitHub Issues](https://github.com/zeikar/commentarium-extension/issues)
+- Discussions: [GitHub Discussions](https://github.com/zeikar/commentarium-extension/discussions)
 
 Start commenting anywhere on the web with Commentarium! 🎉
